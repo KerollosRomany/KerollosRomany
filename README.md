@@ -12,7 +12,6 @@ I'm particularly interested in **backend architecture**, **database design**, **
 
 - 🚀 Building backend services and web apps with **ASP.NET Core (Web API & MVC)**
 - 🌱 Strengthening my skills in **Clean Code, Design Patterns & Database Design**
-- 🎯 Open to **Summer 2027 Backend / .NET Internships**
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kerollos-romany/">
